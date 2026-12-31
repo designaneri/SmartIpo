@@ -6382,8 +6382,8 @@
     "subs": "0.55x",
     "issueSize": "₹750 Cr",
     "minAmount": "₹14,935",
-    "listingPrice": null,
-    "listingGainPct": null,
+    "listingPrice": 140.27,
+    "listingGainPct": -3.26,
     "registrar": {
       "name": "MUFG Intime India Private Limited",
       "email": "ndr.invit@in.mpms.mufg.com",
